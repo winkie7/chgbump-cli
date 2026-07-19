@@ -1,0 +1,11 @@
+{
+  "name": "chgbump-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Natalia Sokol",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/chgbump.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
